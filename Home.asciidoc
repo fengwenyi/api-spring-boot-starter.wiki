@@ -1,0 +1,5 @@
+Welcome to the api-spring-boot-starter wiki!
+
+- [x] [全局异常处理](wiki/global-exception-handler.md)
+- [x] [异常](wiki/exception.md)
+- [x] [自定义注解参数校验](wiki/constraints.md)
